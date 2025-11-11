@@ -8,7 +8,7 @@ __________________
 __________________
 ### _sprints_
 ------------------
-[- Sprint 0]()
+[- Sprint 0](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-0)
 
 [- Sprint 1]()
 
