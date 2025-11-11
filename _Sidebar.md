@@ -31,9 +31,9 @@ __________________
 
 ### Documentatie
 -----------------
-[- DataBase]()
+[- Database]()
 
-[- Posts/Threarts]()
+[- Posts/Threads]()
 
 [- Bootstrap]()
 __________________
