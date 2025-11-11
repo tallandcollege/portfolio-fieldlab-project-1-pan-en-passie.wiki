@@ -10,20 +10,20 @@ __________________
 ------------------
 [- Sprint 0](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-0)
 
-[- Sprint 1]()
+[- Sprint 1](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-1)
 
-[- Sprint 2]()
+[- Sprint 2](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-2)
 
-[- Sprint 3]()
+[- Sprint 3](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-3)
 
-[- Sprint 4]()
+[- Sprint 4](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-4)
 
 __________________
 ### 📒 _Logbooks_
 ------------------
 [- Daily Standup](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/Daily-Stand-Up)
 
-[- Sprint Review]()
+[- Sprint Review](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint--review)
 
 [- Retrospective]()
 
