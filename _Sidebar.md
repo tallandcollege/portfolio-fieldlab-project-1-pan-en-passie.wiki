@@ -31,7 +31,7 @@ __________________
 
 ### Documentatie
 -----------------
-- [DataBase]()
-- [Posts/Threarts]()
-- [Bootstrap]()
+[- DataBase]()
+[- Posts/Threarts]()
+[- Bootstrap]()
 __________________
