@@ -1,12 +1,12 @@
 ### « Welkom bij Pan en Passie  »
 
 __________________
-###  _Wiki_
+## _Wiki_
 ------------------
 [- Home](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki)
 
 __________________
-### _sprints_
+## _sprints_
 ------------------
 [- Sprint 0](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-0)
 
@@ -19,7 +19,7 @@ __________________
 [- Sprint 4](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/sprint-4)
 
 __________________
-### 📒 _Logbooks_
+## _Logboek_
 ------------------
 [- Daily Standup](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/Daily-Stand-Up)
 
@@ -29,7 +29,7 @@ __________________
 
 __________________
 
-### Documentatie
+## Documentatie
 -----------------
 [- Database]()
 
