@@ -21,7 +21,7 @@ __________________
 __________________
 ### 📒 _Logbooks_
 ------------------
-[- Daily Standup]()
+[- Daily Standup](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/Daily-Stand-Up)
 
 [- Sprint Review](https://github.com/tallandcollege/introductie-portfolioproject-23sdb-stichting-natte-neuzen/wiki/Sprint-Review-Logboek)
 
