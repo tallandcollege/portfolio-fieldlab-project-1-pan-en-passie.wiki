@@ -1,4 +1,4 @@
-### « Welkom bij Pan en Passie »
+### « Welkom bij Pan en Passie  »
 
 __________________
 ###  _Wiki_
@@ -21,7 +21,7 @@ __________________
 __________________
 ### 📒 _Logbooks_
 ------------------
-[- Daily Standup](https://github.com/tallandcollege/introductie-portfolioproject-23sdb-stichting-natte-neuzen/wiki/Daily-Stand-Up-Logboek)
+[- Daily Standup]()
 
 [- Sprint Review](https://github.com/tallandcollege/introductie-portfolioproject-23sdb-stichting-natte-neuzen/wiki/Sprint-Review-Logboek)
 
