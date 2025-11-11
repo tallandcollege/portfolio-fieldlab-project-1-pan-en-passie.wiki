@@ -3,7 +3,7 @@
 __________________
 ###  _Wiki_
 ------------------
-[- Home](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie.wiki.git)
+[- Home](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki)
 
 __________________
 ### _sprints_
