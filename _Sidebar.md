@@ -1,8 +1,7 @@
-### « ✦ Welkom bij Stichting ✦ »
-  ˗ˏˋ Natte Neuzen ˎˊ˗
+### « Welkom bij Pan en Passie »
 
 __________________
-### 🌐 Wiki
+###  Wiki
 ------------------
 [- Home](https://github.com/tallandcollege/introductie-portfolioproject-23sdb-stichting-natte-neuzen/wiki)
 
