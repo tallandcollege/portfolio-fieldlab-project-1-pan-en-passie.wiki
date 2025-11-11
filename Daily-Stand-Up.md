@@ -1,7 +1,7 @@
 ## Daily stand-up Logboek
 
-Copy template:
-| Datum:   | 8/9/2025   | Tijd:   | 00:00  |      |
+
+| Datum:   | ?/?/2025   | Tijd:   | 00:00  |      |
 | -------- | ---------- | ------- | ------ | ---- |
 | **Srummaster**    | Arie        |      |
 | **Product Owner** | ?????          |      |
