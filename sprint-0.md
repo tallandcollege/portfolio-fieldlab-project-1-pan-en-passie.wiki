@@ -2,4 +2,4 @@ vragen:
 
 1. welke kleur pallet is handig
 2. wat zijn de goal voor de website
-3.
+3. Is de focus van de website klasikaal gebruik of persoonlijk gebruik
