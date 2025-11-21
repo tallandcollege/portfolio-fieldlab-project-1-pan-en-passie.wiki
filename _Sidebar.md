@@ -4,6 +4,8 @@ __________________
 ## _Wiki_
 ------------------
 [- Home](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki)
+[- Functional Requirements](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/Functional-Requirements)
+
 
 __________________
 ## _sprints_
