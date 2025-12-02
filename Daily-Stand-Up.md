@@ -9,3 +9,13 @@
 | Lennard Straks | | | | | |
 | Joel Wijnalda | | | | | |
 | Abdikarim Hassan | | | | | |
+
+
+| Datum:   | 2/12/2025   | Tijd:   | 14:12 |      |
+| -------- | ---------- | ------- | ------ | ---- |
+| **Srummaster**    | Arie        |      |
+| **Product Owner** | Bart Gielens          |      |
+| **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
+| Lennard Straks | Ik ben best ver, ik moet alleen nog een connectie maken met de database. De rest is extra | Daily voorbereiden en sprintdoel maken | geen | | Ja |
+| Joel Wijnalda |  | | | | |
+| Abdikarim Hassan | | | | | |
