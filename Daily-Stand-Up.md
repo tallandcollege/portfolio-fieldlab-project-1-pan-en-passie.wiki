@@ -1,11 +1,11 @@
 ## Daily stand-up Logboek
 
 
-| Datum:   | ?/?/2025   | Tijd:   | 00:00  |      |
+| Datum:   | ??/??/2025   | Tijd:   | ??:?? |      |
 | -------- | ---------- | ------- | ------ | ---- |
 | **Srummaster**    | Arie        |      |
-| **Product Owner** | ?????          |      |
-| **naam** | **Wat heb ik gisteren gedaan?** | **Wat heb ik vandaag gedaan?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te neme** |
-| Kelvin Derogee | | | | |
-| Silvano Douwes | | | | |
-| Abdikarim Hassan | | | | |
+| **Product Owner** | Bart Gielens          |      |
+| **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
+| Lennard Straks | | | | | |
+| Joel Wijnalda | | | | | |
+| Abdikarim Hassan | | | | | |
