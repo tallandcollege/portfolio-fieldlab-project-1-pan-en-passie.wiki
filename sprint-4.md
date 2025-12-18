@@ -1,1 +1,1 @@
-test
+Aan het einde van deze sprint, staan alle bestaande paginas aan elkaar gesloten. Werkt accounts maken als admin voor andere personen, inloggen en recepten bekijken. Repareren wij de zoekbalk. En hebben wij een live demo staan die Bart Gielens en collegas kan openen.
