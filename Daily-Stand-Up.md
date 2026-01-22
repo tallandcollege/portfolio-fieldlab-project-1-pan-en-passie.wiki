@@ -28,5 +28,5 @@
 | **Product Owner** | Bart Gielens          |      |
 | **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
 | Lennard Straks |  | | | | |
-| Joel Wijnalda | | | | | |
+| Joel Wijnalda | styling met recept toevoeging | recept finihsen | N.V.T| hulp vragen als je nodig hebt | ja |
 | Abdikarim Hassan | | | | | |
