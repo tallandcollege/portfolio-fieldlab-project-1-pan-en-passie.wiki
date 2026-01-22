@@ -27,6 +27,6 @@
 | **Srummaster**    | Arie        |      |
 | **Product Owner** | Bart Gielens          |      |
 | **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
-| Lennard Straks |  | | | | |
-| Joel Wijnalda | styling met recept toevoeging | recept finihsen | N.V.T| hulp vragen als je nodig hebt | ja |
-| Abdikarim Hassan | | | | | |
+| Lennard Straks |  start  | lijst van studenten maken | geen  | hulp vragen  | ja |
+| Joel Wijnalda | start | recept finihsen | N.V.T| hulp vragen als je nodig hebt | ja |
+| Abdikarim Hassan | start  | panel maken voor een chef | kennis | onderzoek | ja |
