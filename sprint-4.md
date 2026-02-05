@@ -1,24 +1,35 @@
 Aan het einde van deze sprint, staan alle bestaande paginas aan elkaar gesloten. Werkt accounts maken als admin voor andere personen, inloggen en recepten bekijken. Repareren wij de zoekbalk. En hebben wij een live demo staan die Bart Gielens en collegas kan openen.
 
-Sterren en categorieën bij recepten (dessert, voorgerecht, hoofdgerecht)
-Recepten worden uitgebreid met een sterrenbeoordeling en ingedeeld in vaste categorieën zoals dessert, voorgerecht en hoofdgerecht. Dit zorgt voor meer overzicht, maakt vergelijken eenvoudiger en verbetert de gebruikerservaring bij het zoeken en filteren.
+# Sprint 4
 
-Afbeeldingen toevoegen aan recepten
-Bij elk recept kan een afbeelding worden toegevoegd. Dit maakt recepten visueel aantrekkelijker en helpt gebruikers beter inschatten hoe het eindresultaat eruitziet.
+In deze sprint ligt de focus op het uitbreiden van de functionaliteit, het verbeteren van de beveiliging
+en het vergroten van de gebruiksvriendelijkheid voor verschillende rollen binnen het systeem.
 
-Wachtwoord wijzigen
-Gebruikers krijgen de mogelijkheid om hun wachtwoord zelf te wijzigen. Dit verhoogt de veiligheid van accounts en geeft gebruikers meer controle over hun eigen gegevens.
+- **Sterrenbeoordeling en categorieën bij recepten**  
+  Recepten worden voorzien van een sterrenbeoordeling en ingedeeld in categorieën zoals dessert,
+  voorgerecht en hoofdgerecht. Dit zorgt voor beter overzicht en maakt zoeken en filteren eenvoudiger.
 
-Beveiliging bij ongeautoriseerde toegang tot addrecipe.php
-Wanneer een student zonder de juiste autorisatie via een omweg op addrecipe.php terechtkomt en probeert een recept toe te voegen, wordt dit geblokkeerd. Er verschijnt een foutmelding:
-“Geen machtigingen om recept toe te voegen.”
-Dit voorkomt misbruik en versterkt de beveiliging van het systeem.
+- **Afbeeldingen toevoegen aan recepten**  
+  Gebruikers kunnen afbeeldingen uploaden bij recepten, waardoor recepten visueel aantrekkelijker
+  en duidelijker worden.
 
-Studentenpanel
-Er wordt een apart panel ontwikkeld voor studenten. Dit panel toont alleen functionaliteiten en informatie die relevant en toegestaan zijn voor studenten, wat zorgt voor een duidelijke en veilige gebruikersomgeving.
+- **Wachtwoord wijzigen**  
+  Gebruikers krijgen de mogelijkheid om hun wachtwoord zelf te wijzigen, wat de veiligheid van
+  accounts verbetert.
 
-Klassenfunctionaliteit
-Het systeem wordt uitgebreid met klassenfunctionaliteit, zodat gebruikers aan specifieke klassen gekoppeld kunnen worden. Dit maakt het mogelijk om informatie, recepten of opdrachten per klas te beheren.
+- **Beveiliging bij ongeautoriseerde toegang tot addrecipe.php**  
+  Wanneer een student zonder de juiste rechten via een omweg op `addrecipe.php` terechtkomt en een
+  recept probeert toe te voegen, wordt dit geblokkeerd met de foutmelding  
+  **"Geen machtigingen om recept toe te voegen"**.
 
-Enquêtefunctionaliteit
-Er wordt een enquêtefunctie toegevoegd waarmee feedback verzameld kan worden. Dit kan gebruikt worden voor evaluaties, meningen of verbeterpunten binnen het systeem.
+- **Studentenpanel**  
+  Er wordt een apart panel ontwikkeld voor studenten, waarin alleen toegestane functionaliteiten
+  zichtbaar en toegankelijk zijn.
+
+- **Klassenfunctionaliteit**  
+  Het systeem wordt uitgebreid met klassenfunctionaliteit, zodat gebruikers aan specifieke klassen
+  gekoppeld kunnen worden.
+
+- **Enquêtefunctionaliteit**  
+  Er wordt een enquêtefunctie toegevoegd om feedback te verzamelen en het systeem verder te kunnen
+  verbeteren.
