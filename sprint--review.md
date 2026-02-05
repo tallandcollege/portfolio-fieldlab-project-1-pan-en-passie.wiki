@@ -1,7 +1,5 @@
 # Sprint Review - Sprint 0
 
-# Gastronomics – Recepten App
-
 ## Projectomschrijving
 Gastronomics is een receptenapp, gebaseerd op de Paprika-app, die gehost wordt via interne servers van Talland.  
 De applicatie is bedoeld voor onderwijsgebruik en richt zich op studenten en docenten binnen de horeca-opleiding.
