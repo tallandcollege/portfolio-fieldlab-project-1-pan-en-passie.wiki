@@ -1,71 +1,131 @@
-Hosted via interne servers via Talland
-Gebaseerd op Paprika (app)
+# Gastronomics – Recepten App
 
-recepten app
-Gastronomics
-Zoeken binnen een database naar recepten
-Zoek functie met zoeken op basis van naam of hoofdingredienten, componenten, allergenen, technieken, moeilijkheidsgraad, verschijningsvormen, texturen
+## Projectomschrijving
+Gastronomics is een receptenapp, gebaseerd op de Paprika-app, die gehost wordt via interne servers van Talland.  
+De applicatie is bedoeld voor onderwijsgebruik en richt zich op studenten en docenten binnen de horeca-opleiding.
 
-Het probleem is als studenten een recept moeten vinden dan zoeken ze op google met verkeerde werkwijze of ingredienten. Alle recepten staan op allemaal verschillende plekken. We willen een telefoon oplossie waar de student kan zoeken met ingredienten of namen naar recepten die oprecht kloppen, die docenten er in kunnen zetten
+Het doel is om één centrale, betrouwbare plek te bieden waar studenten eenvoudig correcte recepten kunnen vinden,
+in plaats van onbetrouwbare bronnen zoals Google te gebruiken.
 
-Studenten accounts moeten gemaakt worden door docenten
+---
 
-Klassen moeten gemaakt worden
+## Probleemstelling
+Studenten zoeken momenteel recepten via Google, wat vaak leidt tot:
+- Verkeerde werkwijzen
+- Onjuiste ingrediënten
+- Verspreide en inconsistente bronnen
 
-Recepten omrekenen
+Daarnaast staan recepten op meerdere plekken, wat onoverzichtelijk is.  
+Er is behoefte aan een mobiele oplossing waarin docenten gecontroleerde recepten kunnen aanbieden.
 
-Stuks of gram gebruiken voor het recept
+---
 
-naam van het product, algemene info, ingredienten in 3 kolommen, simpel Instructies onder elkaar, Recept toepassing
+## Doel van de applicatie
+- Studenten laten zoeken naar **betrouwbare, docent-goedgekeurde recepten**
+- Recepten centraal beheren in één database
+- Ondersteuning bieden voor **klassikaal én praktisch gebruik**
+- Mobiel gebruik optimaliseren (telefoon-first)
 
-Docenten moeten een menu kunnen toevoegen die we linken aan de juiste recepten. Die moet laten zien worden op de juiste dag.
+---
 
-We hopen dat dit online kan gezet worden en in de praktijk gebruikt kan worden.
+## Functionaliteiten
 
-Database:
+### Zoeken & Recepten
+- Zoeken in een database naar recepten
+- Zoekfilters op:
+  - Naam
+  - Hoofdingrediënten
+  - Componenten
+  - Allergenen
+  - Technieken
+  - Moeilijkheidsgraad
+  - Verschijningsvorm
+  - Texturen
+- Receptencategorisatie (vlees, vis, vega, etc.)
+- Recepten kunnen omrekenen
+- Hoeveelheden in **stuks of gram**
 
-Docenten Accounts, Docenten maken klassen en leerling accounts aan.
+---
 
-Docenten accounts kunnen leerlingen aan klassen koppelen
+### Receptopbouw
+Elk recept bevat:
+- Naam van het product
+- Algemene informatie
+- Ingrediënten weergegeven in **3 kolommen**
+- Simpele instructies onder elkaar
+- Recepttoepassing
 
-Klassen kunnen de bemachtiging krijgen om zelf recepten aan te maken
+---
 
-recepten gekoppeld aan klassen waarin ze gemaakt zijn
+### Gebruikers & Rollen
+- Studentenaccounts worden **aangemaakt door docenten**
+- Docentenaccounts beheren:
+  - Klassen
+  - Studenten
+  - Recepten
+- Klassen kunnen rechten krijgen om zelf recepten aan te maken
+- Recepten worden gekoppeld aan de klas waarin ze zijn gemaakt
+- Klassen zien hun eigen recepten
+- Docenten moeten recepten **goedkeuren** voordat deze zichtbaar zijn voor iedereen
 
-klassen moeten hun eigen gemaakte recepten kunnen zien
+---
 
-docenten moeten ze kunnen accepteren waarna ze pas te zien zijn aan elke gebruiker.
+### Klassen & Menu’s
+- Docenten kunnen klassen aanmaken
+- Studenten kunnen aan klassen gekoppeld worden
+- Docenten kunnen menu’s samenstellen
+- Menu’s worden gekoppeld aan recepten
+- Menu’s worden weergegeven per dag
 
+---
 
-***
+## Database Structuur (globaal)
+- Docentenaccounts
+- Studentenaccounts
+- Klassen
+- Recepten
+- Menu’s
+- Recept-goedkeuringen
 
-Studenten moeten heel makkelijk kunnen werken op hun telefoon, en die moet echt de allerbeste functionaliteit hebben
+Relaties:
+- Docenten maken klassen en studenten aan
+- Studenten horen bij één of meerdere klassen
+- Recepten zijn gekoppeld aan klassen
+- Docenten keuren recepten goed voor algemeen gebruik
 
-Recepten categorizatie op basis van vlees, vis, vega etc.
+---
 
+## Gebruik in de praktijk
+De applicatie is bedoeld om:
+- Online beschikbaar te zijn
+- Actief gebruikt te worden tijdens praktijklessen
+- Studenten snel en foutloos te laten werken in de keuken
 
-HELL YEAH WE MOGEN OPRECHT KOKEN MET DE KLAS FUCKING SICKKK
+---
 
+## UX / UI Richtlijnen
+- Mobile-first ontwerp
+- Studenten moeten **zeer eenvoudig** kunnen werken op hun telefoon
+- Focus op snelheid, duidelijkheid en gebruiksgemak
 
-vragen:
+---
 
-1. welke kleur pallet is handig
+## Design Vragen
 
-Altijd frisse aantrekkelijke kleuren
-Mag ook Talland kleuren pallette
-Het moet niet visueel vloeken
+### 1. Kleurpalet
+- Frisse, aantrekkelijke kleuren
+- Eventueel gebaseerd op Talland-kleuren
+- Geen visuele conflicten
 
-2. wat zijn de goal voor de website
+### 2. Doel van de website
+Een educatieve receptenapp voor gecontroleerd en praktisch gebruik binnen het onderwijs.
 
-3. Kunnen we een paar voorbeelden zien van de app waar de website op gebaseerd moet zijn?
+### 3. Inspiratie
+Gebaseerd op de **Paprika app** (receptenbeheer & zoeken).
 
-4. Moeten er verschillende docenten en studenten accounts zijn
-
-Er moeten veel openheid zijn. Maar maar ongeveer 25 studenten (klas) en docenten kunnen toevoegen, en alleen docenten en maker kunnen beheren. Iedereen moet kunnen inzien. Docenten moeten recepten kunnen accepteren voor het wijde web. Die recepten moeten wel nog binnen de klas te zien zijn.
-
-5. Moeten er verschillende klassen groepen gemaakt kunnen worden door docenten
-
-6. Moet het alleen voor recepten zijn, of ook voor wat opdrachten. Bijvoorbeeld bedenk zelf een recept met tomatenpuree.
-
-7. Is de focus van de website klasikaal gebruik of persoonlijk gebruik
- - Wil u dan ook recepten kunnen geven als soort van school opdrachten (delen met een bepaalde klas)
+### 4. Accounts & Rechten
+- Verschil tussen docenten en studenten
+- Ongeveer 25 studenten per klas
+- Alleen docenten en makers kunnen beheren
+- Iedereen kan recepten inzien
+- Docenten
