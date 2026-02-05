@@ -25,6 +25,8 @@ Omschrijving van de STAR methode.
 - **Joël:** Meer structuur aanbrengen in het werkproces.  
 - **Lennard:** Meer structuur aanbrengen in het werkproces.
 
+---
+
 # Sprint Retrospective – Sprint 2
 
 ## Wat ging er goed?
