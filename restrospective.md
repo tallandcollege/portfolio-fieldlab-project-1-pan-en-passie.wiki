@@ -94,5 +94,5 @@ Omschrijving van de STAR methode.
 
 ## Persoonlijke leerpunten
 - **Abdi:** .  
-- **Joël:** .  
+- **Joël:** Een zwakte die ik tegenkwam in deze sprint was het overschatten van hoe complex mijn projectgedeeltes waren. hierdoor had ik vooral gefocussed op mijn werk, en durfde ik niet om een ander, groter gedeelte te beginnen zonder een green light van de andere    
 - **Lennard:** .
