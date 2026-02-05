@@ -22,7 +22,7 @@ Omschrijving van de STAR methode.
 
 ## Persoonlijke leerpunten
 - **Abdi:** Meer structuur aanbrengen in het werkproces.  
-- **Joël:** Meer structuur aanbrengen in het werkproces.  
+- **Joël:** Ik heb mezelf geleerd over de meer formele werkstyle die er aan het moment gevolgd wordt (wiki, branches, ect.) 
 - **Lennard:** Meer structuur aanbrengen in het werkproces.
 
 ---
@@ -45,7 +45,7 @@ Omschrijving van de STAR methode.
 
 ## Persoonlijke leerpunten
 - **Abdi:** Beter plannen.  
-- **Joël:** Beter plannen.  
+- **Joël:** Styling op pagina zetten en controle 
 - **Lennard:** Beter plannen.
 
 ---
@@ -71,7 +71,7 @@ Omschrijving van de STAR methode.
 
 ## Persoonlijke leerpunten
 - **Abdi:** Beter plannen en de planning realistischer inschatten.  
-- **Joël:** Beter plannen en de planning realistischer inschatten.  
+- **Joël:** Meer focussen op project.  
 - **Lennard:** Beter plannen en de planning realistischer inschatten.
 
 # Sprint Retrospective – Sprint 4
