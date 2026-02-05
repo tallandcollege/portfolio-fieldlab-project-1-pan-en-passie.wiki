@@ -76,23 +76,24 @@ Omschrijving van de STAR methode.
 
 # Sprint Retrospective – Sprint 4
 ## Wat ging er goed?
-- De receptenpagina is afgerond.  
-- Het toevoegen van recepten werkt.  
-- Het gebruikersaccount-systeem is gerealiseerd.
+-   sprintdoel gehaald
+-   
+- 
 
 ## Sprintdoel voor de volgende sprint
-- Leraar- en leerlingaccounts implementeren.  
-- Start maken met het klassensysteem.  
-- Beginnen met het updaten en verwijderen van recepten (update & delete).
+- class syteem afmaken  
+- profiel pagina verbeteren.  
+- sart van receptenboek pagina
 
 ## Wat laten we achter?
-- De planning was opnieuw een aandachtspunt.  
-- 
+- communicatie. 
+- branch maken.
+- dat het alles optijd af is
 
 ## Teamcommitment
-- 
+- de team zat hard te werken
 
 ## Persoonlijke leerpunten
-- **Abdi:** .  
+- **Abdi:** zorgen dat ik alles beter aanpak.  
 - **Joël:** Een zwakte die ik tegenkwam in deze sprint was het overschatten van hoe complex mijn projectgedeeltes waren. hierdoor had ik vooral gefocussed op mijn werk, en durfde ik niet om een ander, groter gedeelte te beginnen zonder een green light van de andere    
-- **Lennard:** .
+- **Lennard:** beter planning maken en er ook aanhouden.
