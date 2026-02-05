@@ -77,9 +77,7 @@ Omschrijving van de STAR methode.
 # Sprint Retrospective – Sprint 4
 ## Wat ging er goed?
 -   sprintdoel gehaald
--   
-- 
-
+   
 ## Sprintdoel voor de volgende sprint
 - class syteem afmaken  
 - profiel pagina verbeteren.  
