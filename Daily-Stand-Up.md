@@ -1,5 +1,7 @@
 ## Daily stand-up Logboek
 
+https://docs.google.com/document/d/18y_LeI4Tg_8euBVz2W826BJWXt8hmOzxD3JDok3MhQE/edit?usp=sharing
+
 
 | Datum:   | ??/??/2025   | Tijd:   | ??:?? |      |
 | -------- | ---------- | ------- | ------ | ---- |
