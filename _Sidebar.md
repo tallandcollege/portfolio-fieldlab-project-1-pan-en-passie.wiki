@@ -36,6 +36,8 @@ __________________
 -----------------
 [- Database]()
 
+[- AVG](https://github.com/tallandcollege/portfolio-fieldlab-project-1-pan-en-passie/wiki/AVG)
+
 [- Posts/Threads]()
 
 [- Bootstrap]()
