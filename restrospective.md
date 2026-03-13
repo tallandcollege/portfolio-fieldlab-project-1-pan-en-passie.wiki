@@ -95,3 +95,32 @@ Omschrijving van de STAR methode.
 - **Abdi:** zorgen dat ik alles beter aanpak.  
 - **Joël:** Een zwakte die ik tegenkwam in deze sprint was het overschatten van hoe complex mijn projectgedeeltes waren. hierdoor had ik vooral gefocussed op mijn werk, en durfde ik niet om een ander, groter gedeelte te beginnen zonder een green light van de andere    
 - **Lennard:** beter planning maken en er ook aanhouden.
+
+---
+
+# Sprint Retrospective – Sprint 3
+
+## Wat ging er goed?
+- De communicatie was heel erg goed deze sprint.
+- de laatste dag was super productief ook al was het last moment
+
+
+## Sprintdoel voor de volgende sprint
+- Toevoegen van een studenten paneel met functionaliteit om recepten in te leveren en feedback bekijken
+- Docenten moeten door student gemaakte recepten kunnen nakijken
+- code comments schrijven
+- README schrijven
+- Een geheel maken van het project om te overhandigen
+
+## Wat laten we achter?
+- Uitstellen van werk
+- last moment alles afmaken
+- hergebruiken van sprint review presentatie
+
+## Teamcommitment
+- Goeie communicatie dat zetten we door!
+
+## Persoonlijke leerpunten
+- **Abdi:** Sneller hulp zoeken als ik ergens op vast loop.
+- **Joël:** Meer chatGPT gebruiken bij het fixen van bugs, meer up to date zijn met de versie. En daarover communiceren als je er op vastloopt.
+- **Lennard:** Minder uitstellen van werk.
