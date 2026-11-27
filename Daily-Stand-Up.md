@@ -32,3 +32,23 @@ https://docs.google.com/document/d/18y_LeI4Tg_8euBVz2W826BJWXt8hmOzxD3JDok3MhQE/
 | Lennard Straks |  start  | lijst van studenten maken | geen  | hulp vragen  | ja |
 | Joel Wijnalda | start | recept finihsen | N.V.T| hulp vragen als je nodig hebt | ja |
 | Abdikarim Hassan | start  | panel maken voor een chef | kennis | onderzoek | ja |
+
+
+| Datum:   | 09/02/2026   | Tijd:   | 12:00 |      |
+| -------- | ---------- | ------- | ------ | ---- |
+| **Srummaster**    | Arie        |      |
+| **Product Owner** | Bart Gielens          |      |
+| **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
+| Lennard Straks |  start  | presentatie gemaakt voor Bart Gielens. | geen  | hulp vragen  | ja |
+| Joel Wijnalda |NVT | Recepten Tonen afronden  | N.V.T| NVT | NVT |
+| Abdikarim Hassan | start  | Foto’s toevoegen bij recepten en opnemen in de database.  | misschien bij het uitvogelen van BLOB | onderzoek | ja |
+
+| Datum:   | 10/02/2026   | Tijd:   | 09:00 |      |
+| -------- | ---------- | ------- | ------ | ---- |
+| **Srummaster**    | Arie        |      |
+| **Product Owner** | Bart Gielens          |      |
+| **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
+| Lennard Straks |  NVT  | Ziek | NVT  | NVT  | NVT |
+| Joel Wijnalda | middle | Recepten Tonen afronden  | N.V.T| NVT | ja |
+| Abdikarim Hassan | middle  | zorgen dat de BLOB zichbaar en gebruik kan maken (add_recipe verandert erbij)  | uitvogelen hoe je een blob kan tonen op een website | onderzoek | ja |
+
