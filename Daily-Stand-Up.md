@@ -1,6 +1,6 @@
 ## Daily stand-up Logboek
 
-https://docs.google.com/document/d/18y_LeI4Tg_8euBVz2W826BJWXt8hmOzxD3JDok3MhQE/edit?usp=sharing
+
 
 
 | Datum:   | ??/??/2025   | Tijd:   | ??:?? |      |
@@ -51,4 +51,14 @@ https://docs.google.com/document/d/18y_LeI4Tg_8euBVz2W826BJWXt8hmOzxD3JDok3MhQE/
 | Lennard Straks |  NVT  | Ziek | NVT  | NVT  | NVT |
 | Joel Wijnalda | middle | Recepten Tonen afronden  | N.V.T| NVT | ja |
 | Abdikarim Hassan | middle  | zorgen dat de BLOB zichbaar en gebruik kan maken (add_recipe verandert erbij)  | uitvogelen hoe je een blob kan tonen op een website | onderzoek | ja |
+
+
+| Datum:   | 12/02/2026   | Tijd:   | 11:00 |      |
+| -------- | ---------- | ------- | ------ | ---- |
+| **Srummaster**    | Arie        |      |
+| **Product Owner** | Bart Gielens          |      |
+| **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
+| Lennard Straks |  einde | reccepten | NVT  | NVT  | NVT |
+| Joel Wijnalda | einde | Sterrensysteem afmaken | N.V.T| geen | ja |
+| Abdikarim Hassan | einde  | zorgen dat de profiel edit pagina klaar is | geen | geen | ja |
 
