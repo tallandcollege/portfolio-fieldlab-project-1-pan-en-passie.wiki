@@ -58,7 +58,7 @@
 | **Srummaster**    | Arie        |      |
 | **Product Owner** | Bart Gielens          |      |
 | **naam** | **Hoe ver ben ik ten opzichte van het sprintdoel** | **Wat ga ik vandaag doen** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** | **Ga ik het sprintdoel redden?** |
-| Lennard Straks |  einde | reccepten | NVT  | NVT  | NVT |
+| Lennard Straks |  einde |  recept linken aan een klas | NVT  | NVT  | NVT |
 | Joel Wijnalda | einde | Sterrensysteem afmaken | N.V.T| geen | ja |
 | Abdikarim Hassan | einde  | zorgen dat de profiel edit pagina klaar is | geen | geen | ja |
 
